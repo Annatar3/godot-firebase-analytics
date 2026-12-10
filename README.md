@@ -14,7 +14,7 @@ Used in production by [Ironfield](https://play.google.com/store/apps/details?id=
 
 ## Requirements
 
-- Godot 4.2 or newer (Android plugin v2).
+- Godot 4.2 or newer, which Android plugins v2 need. Built against the Godot 4.3 plugin API and used in production on Godot 4.3 and 4.7.2.
 - An Android export preset with **Use Gradle Build** on and **min SDK 24 or higher**. Firebase Analytics 24 needs SDK 24, and a lower value fails the manifest merge.
 - A Firebase project with an Android app for your package name (the free Spark plan is enough).
 
