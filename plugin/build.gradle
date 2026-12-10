@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.library' version '8.6.1'
+}
+
+android {
+    namespace 'org.annatar3.firebase'
+    compileSdk 34
+    defaultConfig {
+        minSdk 21
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildFeatures {
+        buildConfig false
+    }
+}
+
+// Godot and Firebase come from the game's own build (the export plugin adds the Firebase Maven
+// dependency), so they are compile-only here. Keep FIREBASE in step with addons/firebase/export_plugin.gd.
+def FIREBASE = '24.0.0'
+dependencies {
+    compileOnly files('libs/godot-lib-4.3-classes.jar')
+    compileOnly "com.google.firebase:firebase-analytics:$FIREBASE"
+}
